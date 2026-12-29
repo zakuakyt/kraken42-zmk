@@ -1,0 +1,5 @@
+#include "kraken42.dtsi"
+
+&kraken_transform {
+    col-offset = <6>;
+};

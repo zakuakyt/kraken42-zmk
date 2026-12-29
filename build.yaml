@@ -1,0 +1,10 @@
+include:
+  - board: nice_nano//zmk
+    shield: kraken42_test
+    artifact-name: right_usb_test
+  - board: nice_nano//zmk
+    shield: kraken42_left
+    artifact-name: kraken42_left
+  - board: nice_nano//zmk
+    shield: kraken42_right
+    artifact-name: kraken42_right
