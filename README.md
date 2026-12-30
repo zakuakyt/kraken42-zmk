@@ -22,10 +22,10 @@ For the first test, leave the batteries disconnected and use a USB data cable. F
 Tab   Q W E R T       Y U I O P Backspace
 Ctrl  A S D F G       H J K L ; '
 Shift Z X C V B       N M , . / Esc
-      GUI Num Space   Enter Sym AltGr
+      Num GUI Space   Enter Sym AltGr
 ~~~
 
-Tap Tab for a normal Tab or hold it for the Num layer. The middle left thumb also activates Num. Hold either for numbers on Q through P, arrows on H J K L, USB on F, Bluetooth on G, and Bluetooth profiles 1–3 on A S D. Hold Sym for symbols. Edit [the keymap](config/kraken42.keymap) and push to rebuild.
+The left thumb keys are Num, Windows, and Space from left to right. Hold Num for numbers on Q through P, arrows on H J K L, USB on F, Bluetooth on G, and Bluetooth profiles 1–3 on A S D. Hold Sym for symbols. Edit [the keymap](config/kraken42.keymap) and push to rebuild.
 
 ## PCB notes
 
